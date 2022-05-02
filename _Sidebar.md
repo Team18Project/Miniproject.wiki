@@ -1,6 +1,6 @@
 0. [Home](https://github.com/Team18Project/Miniproject/wiki)
 
 ### 1. 서비스
-* [서비스 상세](https://github.com/Team18Project/Miniproject/wiki/사용가이드)
+* [서비스 상세](https://github.com/Team18Project/Miniproject/wiki/서비스-상세)
 * [사용 가이드](https://github.com/Team18Project/Miniproject/wiki/사용가이드)
 * [기술 상세](https://github.com/Team18Project/Miniproject/wiki/기술-상세)
