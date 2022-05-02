@@ -1,1 +1,1 @@
-Welcome to the Miniproject wiki!
+책, 영화, 드라마를 기록하는 프로그램 제작
