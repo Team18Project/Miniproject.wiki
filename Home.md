@@ -6,7 +6,7 @@
 
 목차
 ---
-0. [Home](https://github.com/Team18Project/Miniproject/wiki)
+### 0. [Home](https://github.com/Team18Project/Miniproject/wiki)
 
 ### 1. 서비스
 * [서비스 상세](https://github.com/Team18Project/Miniproject/wiki/서비스-상세)
