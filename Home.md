@@ -10,7 +10,9 @@
 * [기술 상세](https://github.com/Team18Project/Miniproject/wiki/기술-상세)
 
 ### 2. 협업
- * [프로젝트 참여자](https://github.com/Team18Project/Miniproject/wiki/프로젝트-참여자)
+*[개발 일지](https://github.com/Team18Project/Miniproject/wiki/개발일지)
+* [프로젝트 참여자](https://github.com/Team18Project/Miniproject/wiki/프로젝트-참여자)
+
 
 
 프로젝트 참여자
